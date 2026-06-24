@@ -49,3 +49,22 @@ qtcreator-*
 
 # Catkin custom files
 CATKIN_IGNORE
+
+
+# ROS2 bag files — must never be committed
+*.db3
+*.bag
+*.mcap
+
+# Node.js — Git hook dependencies
+node_modules/
+.npm/
+
+# colcon build output
+compile_commands.json
+
+# Setup audit logs — local only, do not commit
+config/logs/
+devops/logs/
+scripts/logs/
+tools/logs/
