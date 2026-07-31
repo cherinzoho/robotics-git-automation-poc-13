@@ -68,3 +68,19 @@ config/logs/
 devops/logs/
 scripts/logs/
 tools/logs/
+
+# ── Added by repo-config ─────────────────────────────────────────────────────
+# ROS colcon install space
+install/
+# ROS colcon log output
+log/
+# repo-config state file
+.repo-config-state.json
+# run logs
+*.log
+# local secrets
+*.secrets
+# local secrets
+project.secrets
+# Python bytecode cache
+__pycache__/
